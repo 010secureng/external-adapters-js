@@ -39,6 +39,6 @@
   "dependencies": {
     "@chainlink/external-adapter-framework": "2.7.0",
     "tslib": "2.4.1",
-    "uuid": "^8.3.0"
+    "uuid": "^14.0.0"
   }
 }
